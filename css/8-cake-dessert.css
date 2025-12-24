@@ -1,0 +1,37 @@
+#cake-dessert {
+  width: 100%;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    text-align: center;
+
+    .images_wrapper {
+      width: 100%;
+
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+
+      img {
+        width: calc(100% / 3 - 1.66666667rem);
+        aspect-ratio: 1/1;
+        object-fit: cover;
+      }
+
+      @media (max-width: 990px) {
+        img {
+          width: calc(100% / 2 - 1.25rem);
+        }
+      }
+
+      @media (max-width: 990px) {
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+}

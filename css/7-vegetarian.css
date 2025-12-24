@@ -1,0 +1,153 @@
+#vegetarian {
+  width: 100%;
+  background-image: linear-gradient(rgb(26, 26, 26), rgb(64, 64, 64));
+  padding-top: 5rem;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+
+    .img_wrapper {
+      width: 100%;
+      padding: 4rem;
+      position: relative;
+      z-index: 2;
+
+      img {
+        width: 100%;
+        border-radius: 20px;
+      }
+
+      &::before {
+        content: "";
+        width: calc(50% - 6rem);
+        height: calc(100% - 11rem);
+        background-color: var(--secondary);
+        border-radius: 20px;
+
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: -1;
+      }
+
+      &::after {
+        content: "";
+        width: calc(50% - 10rem);
+        height: calc(50%);
+        background-color: var(--secondary);
+        border-radius: 20px;
+
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        z-index: -1;
+      }
+    }
+
+    .card {
+      width: 41%;
+      background-color: white;
+      padding: 4rem 2rem;
+      border-radius: 20px;
+      margin-right: 9rem;
+      z-index: 20;
+      margin-top: calc(-196px - 5rem);
+
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      h3.title {
+        color: var(--secondary);
+      }
+
+      p.des.lg {
+        font-weight: normal;
+        line-height: 32px;
+      }
+    }
+
+    @media (max-width: 990px) {
+      .img_wrapper {
+        padding: 3rem;
+
+        &::before {
+          width: 50%;
+        }
+
+        &::after {
+          width: 50%;
+        }
+      }
+
+      .card {
+        width: 50%;
+        margin-right: 5rem;
+        margin-top: -12rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .img_wrapper {
+        padding: 2.5rem;
+
+        &::before {
+          width: 60%;
+        }
+
+        &::after {
+          width: 60%;
+        }
+      }
+
+      .card {
+        width: 70%;
+        margin-right: 5rem;
+        margin-top: -8rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .img_wrapper {
+        padding: 2rem;
+
+        &::before {
+          width: 40%;
+          height: 70%;
+        }
+
+        &::after {
+          width: 70%;
+          height: 50%;
+        }
+      }
+
+      .card {
+        width: 90%;
+        margin-right: 0rem;
+        margin-top: 2rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .img_wrapper {
+        &::before {
+          width: 50%;
+          height: 70%;
+        }
+
+        &::after {
+          width: 50%;
+          height: 70%;
+        }
+      }
+
+      .card {
+        width: 100%;
+        margin-right: 0rem;
+        margin-top: 1rem;
+      }
+    }
+  }
+}
